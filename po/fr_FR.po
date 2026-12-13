@@ -19,3 +19,6 @@ msgstr "Cibles AIS"
 
 msgid "Shows where your ship and AIS targets go when they keep turning as they do now. Uses the rate of turn, else the compass or the GPS course."
 msgstr "Montre où vont votre bateau et les cibles AIS s'ils continuent à tourner comme maintenant. Utilise le taux de giration (ROT), sinon le compas ou la route GPS."
+
+msgid "Course Predictor"
+msgstr "Prédiction de route"

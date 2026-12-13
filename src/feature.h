@@ -1,10 +1,10 @@
 /***************************************************************************
- *   conning_pi: aids for looking ahead on the chart, for OpenCPN
+ *   course_predictor_pi: aids for looking ahead on the chart, for OpenCPN
  *   SPDX-License-Identifier: GPL-2.0-or-later
  ***************************************************************************/
 
-#ifndef CONNING_FEATURE_H
-#define CONNING_FEATURE_H
+#ifndef COURSE_PREDICTOR_FEATURE_H
+#define COURSE_PREDICTOR_FEATURE_H
 
 #include <wx/wx.h>
 #include <wx/fileconf.h>
@@ -21,7 +21,7 @@ struct OwnShip {
 
 /**
  * One function of the plugin. The plugin holds a list of them, so that another one is a
- * class of its own and a line in ConningPi::ConningPi().
+ * class of its own and a line in CoursePredictorPi::CoursePredictorPi().
  */
 class Feature {
 public:
@@ -42,4 +42,4 @@ public:
   bool dark = false;
 };
 
-#endif  // CONNING_FEATURE_H
+#endif  // COURSE_PREDICTOR_FEATURE_H

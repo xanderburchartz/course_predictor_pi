@@ -1,10 +1,10 @@
 /***************************************************************************
- *   conning_pi: aids for looking ahead on the chart, for OpenCPN
+ *   course_predictor_pi: aids for looking ahead on the chart, for OpenCPN
  *   SPDX-License-Identifier: GPL-2.0-or-later
  ***************************************************************************/
 
-#ifndef CONNING_TURN_CURVE_H
-#define CONNING_TURN_CURVE_H
+#ifndef COURSE_PREDICTOR_TURN_CURVE_H
+#define COURSE_PREDICTOR_TURN_CURVE_H
 
 #include <map>
 #include <vector>
@@ -54,4 +54,4 @@ private:
   wxCheckBox *m_cbOwn = nullptr, *m_cbAis = nullptr;
 };
 
-#endif  // CONNING_TURN_CURVE_H
+#endif  // COURSE_PREDICTOR_TURN_CURVE_H

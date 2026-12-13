@@ -19,3 +19,6 @@ msgstr "Bersagli AIS"
 
 msgid "Shows where your ship and AIS targets go when they keep turning as they do now. Uses the rate of turn, else the compass or the GPS course."
 msgstr "Mostra dove vanno la tua nave e i bersagli AIS se continuano ad accostare come ora. Usa la velocità di accostata (ROT), altrimenti la bussola o la rotta GPS."
+
+msgid "Course Predictor"
+msgstr "Previsione di rotta"

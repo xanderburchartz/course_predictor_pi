@@ -1,10 +1,10 @@
 /***************************************************************************
- *   conning_pi: aids for looking ahead on the chart, for OpenCPN
+ *   course_predictor_pi: aids for looking ahead on the chart, for OpenCPN
  *   SPDX-License-Identifier: GPL-2.0-or-later
  ***************************************************************************/
 
-#ifndef CONNING_PI_H
-#define CONNING_PI_H
+#ifndef COURSE_PREDICTOR_PI_H
+#define COURSE_PREDICTOR_PI_H
 
 #include <memory>
 #include <string>
@@ -18,9 +18,9 @@
 #include "feature.h"
 #include "rate_of_turn.h"
 
-class ConningPi : public wxEvtHandler, public opencpn_plugin_118 {
+class CoursePredictorPi : public wxEvtHandler, public opencpn_plugin_118 {
 public:
-  explicit ConningPi(void* ppimgr);
+  explicit CoursePredictorPi(void* ppimgr);
 
   int Init() override;
   bool DeInit() override;
@@ -30,7 +30,7 @@ public:
   int GetPlugInVersionMinor() override;
   int GetPlugInVersionPatch() override;
   wxBitmap* GetPlugInBitmap() override { return &m_bitmap; }
-  wxString GetCommonName() override { return "Conning"; }
+  wxString GetCommonName() override { return "Course Predictor"; }
   wxString GetShortDescription() override;
   wxString GetLongDescription() override;
 
@@ -76,4 +76,4 @@ private:
   wxBitmap m_bitmap;
 };
 
-#endif  // CONNING_PI_H
+#endif  // COURSE_PREDICTOR_PI_H

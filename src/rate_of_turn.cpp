@@ -1,5 +1,5 @@
 /***************************************************************************
- *   conning_pi: aids for looking ahead on the chart, for OpenCPN
+ *   course_predictor_pi: aids for looking ahead on the chart, for OpenCPN
  *   SPDX-License-Identifier: GPL-2.0-or-later
  ***************************************************************************/
 

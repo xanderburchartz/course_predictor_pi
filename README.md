@@ -1,4 +1,4 @@
-# Conning
+# Course Predictor
 
 A plugin for OpenCPN with aids for looking ahead on the chart. Its first one is the curved course line.
 
@@ -33,7 +33,7 @@ The calculation of the rate of turn has a test of its own:
     clang++ -std=c++17 -Isrc test/rate_of_turn_test.cpp src/rate_of_turn.cpp && ./a.out
 
 ## Another function
-A class after `Feature` (src/feature.h) and a line in the constructor of `ConningPi`.
+A class after `Feature` (src/feature.h) and a line in the constructor of `CoursePredictorPi`.
 
 ## License
 GPL-2.0-or-later, see [COPYING](COPYING).

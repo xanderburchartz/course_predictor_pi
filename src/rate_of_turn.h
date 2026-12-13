@@ -1,10 +1,10 @@
 /***************************************************************************
- *   conning_pi: aids for looking ahead on the chart, for OpenCPN
+ *   course_predictor_pi: aids for looking ahead on the chart, for OpenCPN
  *   SPDX-License-Identifier: GPL-2.0-or-later
  ***************************************************************************/
 
-#ifndef CONNING_RATE_OF_TURN_H
-#define CONNING_RATE_OF_TURN_H
+#ifndef COURSE_PREDICTOR_RATE_OF_TURN_H
+#define COURSE_PREDICTOR_RATE_OF_TURN_H
 
 #include <cstdint>
 #include <deque>
@@ -73,4 +73,4 @@ std::optional<double> HeadingFrom127250(const std::vector<uint8_t>& data);
  *  30 seconds (-127, 127). */
 double AisRateOfTurn(int rotais);
 
-#endif  // CONNING_RATE_OF_TURN_H
+#endif  // COURSE_PREDICTOR_RATE_OF_TURN_H

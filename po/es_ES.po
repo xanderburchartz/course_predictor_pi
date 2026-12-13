@@ -19,3 +19,6 @@ msgstr "Blancos AIS"
 
 msgid "Shows where your ship and AIS targets go when they keep turning as they do now. Uses the rate of turn, else the compass or the GPS course."
 msgstr "Muestra adónde van su barco y los blancos AIS si siguen girando como ahora. Usa la velocidad de giro (ROT) o, si no la hay, el compás o el rumbo GPS."
+
+msgid "Course Predictor"
+msgstr "Predicción de rumbo"
