@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Curved Course Line"
+msgstr "Gekrümmte Kurslinie"
+
+msgid "Curved course line"
+msgstr "Gekrümmte Kurslinie"
+
+msgid "Own Ship"
+msgstr "Eigenes Schiff"
+
+msgid "AIS Targets"
+msgstr "AIS-Ziele"
+
+msgid "Shows where your ship and AIS targets go when they keep turning as they do now. Uses the rate of turn, else the compass or the GPS course."
+msgstr "Zeigt, wohin Ihr Schiff und AIS-Ziele fahren, wenn sie weiter drehen wie jetzt. Nutzt die Drehrate (ROT), sonst den Kompass oder den GPS-Kurs."
